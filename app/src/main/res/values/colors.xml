@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#C08497</color>
+    <color name="colorPrimaryDark">#A16277</color>
+    <color name="colorPrimaryLight">#FCE7F3</color>
+
+    <color name="colorAccent">#F4A261</color>
+
+    <color name="colorBackground">#FFF8F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+
+    <color name="colorText">#3D405B</color>
+    <color name="colorTextSecondary">#6C757D</color>
+
+    <color name="colorDivider">#E9ECEF</color>
+
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorError">#F44336</color>
+</resources>

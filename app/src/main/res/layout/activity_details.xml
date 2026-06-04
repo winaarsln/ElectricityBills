@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/colorBackground">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/colorPrimary" android:elevation="4dp" android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+            <androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12dp" app:cardCornerRadius="8dp" app:cardElevation="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⚡ Bill Details" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_marginBottom="12dp"/>
+                    <!--  Month Row  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Month" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDetailMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/colorText" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Units Row  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Units Used" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDetailUnits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/colorText" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Rebate Row  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Rebate" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDetailRebate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/colorText" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Breakdown  -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Block Breakdown:" android:textColor="@color/colorTextSecondary" android:textSize="13sp" android:layout_marginTop="8dp"/>
+                    <TextView android:id="@+id/tvDetailBreakdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/colorSurface" android:fontFamily="monospace" android:padding="10dp" android:textColor="@color/colorText" android:textSize="13sp" android:layout_marginTop="4dp" android:layout_marginBottom="8dp"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Total Charges  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Total Charges" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDetailTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/colorText" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Final Cost  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp" android:background="@color/colorPrimaryLight">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Final Cost (after rebate)" android:textStyle="bold" android:textColor="@color/colorPrimary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvDetailFinal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/colorPrimary" android:textSize="20sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!--  Action Buttons  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginHorizontal="12dp" android:layout_marginBottom="16dp">
+                <Button android:id="@+id/btnEdit" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:backgroundTint="@color/colorPrimary" android:text="✏ Edit" android:textColor="@android:color/white"/>
+                <Button android:id="@+id/btnDelete" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="6dp" android:backgroundTint="@color/colorError" android:text="🗑 Delete" android:textColor="@android:color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

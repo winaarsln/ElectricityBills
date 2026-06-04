@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Electricity Bill Calculator</string>
+    <string name="menu_records">Records</string>
+    <string name="menu_about">About</string>
+</resources>

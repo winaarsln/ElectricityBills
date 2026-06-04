@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/colorBackground">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/colorPrimary" android:elevation="4dp" android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+            <!--  Profile Picture  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/colorPrimary" android:gravity="center" android:orientation="vertical" android:paddingTop="24dp" android:paddingBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/imgProfile"
+                    android:layout_width="96dp"
+                    android:layout_height="111dp"
+                    android:background="@drawable/profile_pic"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Nursyazwina Ruslan"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Student ID: 2025513489"
+                    android:textColor="#CCffffff"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!--  Info Card  -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12dp" app:cardCornerRadius="8dp" app:cardElevation="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <!--  Course Code  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Course Code" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="ICT602"
+                            android:textColor="@color/colorText"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Course Name  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Course Name" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Mobile Technology and Development"
+                            android:textColor="@color/colorText"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  Copyright  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Copyright"
+                            android:textColor="@color/colorTextSecondary"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="© ElectricityBills 2026"
+                            android:textColor="@color/colorText"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/colorDivider"/>
+                    <!--  GitHub URL  -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="App Website" android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+                        <TextView android:id="@+id/tvGithubUrl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="View on GitHub →" android:textColor="@color/colorPrimary" android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!--  How to Use Card  -->
+            <androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12dp" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📖 How to Use This App" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_marginBottom="10dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1️⃣ On the main screen, select the billing month from the dropdown." android:textSize="13sp" android:textColor="@color/colorText" android:paddingBottom="6dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2️⃣ Enter the number of electricity units (kWh) used. Must be between 1 and 1000." android:textSize="13sp" android:textColor="@color/colorText" android:paddingBottom="6dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3️⃣ Drag the slider to set the rebate percentage (0%–5%)." android:textSize="13sp" android:textColor="@color/colorText" android:paddingBottom="6dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4️⃣ Tap 'Calculate Bill' to see the block-by-block breakdown, total charges, and final cost." android:textSize="13sp" android:textColor="@color/colorText" android:paddingBottom="6dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5️⃣ Tap 'Save to Records' to store the bill in the local database." android:textSize="13sp" android:textColor="@color/colorText" android:paddingBottom="6dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="6️⃣ Open 'Records' from the menu to view all saved bills. Tap any row to see details, edit, or delete." android:textSize="13sp" android:textColor="@color/colorText"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
